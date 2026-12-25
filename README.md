@@ -41,6 +41,7 @@ The login sends each user to the correct page. `BDEstagios.php` has the classes 
 
 ## Database
 
+The database has **20 tables** connected by primary and foreign keys. The main ones are:
 ```mermaid
 erDiagram
     COMPANY ||--o{ BRANCH : has
