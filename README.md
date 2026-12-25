@@ -41,16 +41,14 @@ The login sends each user to the correct page. `BDEstagios.php` has the classes 
 
 ## Database
 
-The database has **20 tables** connected by primary and foreign keys. The main ones are:
-
 ```mermaid
 erDiagram
     COMPANY ||--o{ BRANCH : has
     BRANCH ||--o{ INTERNSHIP : receives
     STUDENT ||--o{ INTERNSHIP : does
     TRAINER ||--o{ INTERNSHIP : follows
-    CLASS ||--o{ STUDENT : includes
-    COURSE ||--o{ CLASS : has
+    SCHOOL_CLASS ||--o{ STUDENT : includes
+    COURSE ||--o{ SCHOOL_CLASS : has
 ```
 
 Some rules are kept in the database itself:
